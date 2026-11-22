@@ -25,7 +25,7 @@
 | 구성 | 내용 |
 |---|---|
 | 본 실습 (0–6단계) | 데이터 1.1GB → RADIO 특징 → 정책 학습 → 시뮬레이터 평가 → 미리 준비된 명령문 실험. 9B 언어 모델은 내려받지 않음 |
-| 부록 A (선택) | 새 명령문을 Nemotron으로 직접 인코딩. 첫 실행 시 17.8GB 다운로드, 수업 후 권장 |
+| 부록 A (선택) | 새 명령문을 Nemotron으로 직접 인코딩. 첫 실행 시 17.8GB 다운로드 |
 | `nemotron_text_embeddings.npz` | 미리 계산한 Nemotron 임베딩 82개 (본 실습용) |
 
 원본 노트북 `nemotron_vla.ipynb`, `nemotron_vla_minimal.ipynb`는 참고용입니다. Colab에서 그대로 실행하면 설치 누락, 없는 파일 참조, mamba-ssm 빌드, RAM 부족(69–85GB) 때문에 끝까지 실행되지 않습니다.
